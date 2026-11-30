@@ -19,8 +19,8 @@ Two art styles: **Realistic**, and **Brick**, a toy-brick and voxel look (F3, or
 
 Get the latest version from **[Releases](../../releases/latest)**:
 
-- **Windows** (10 or 11, 64-bit): `RushCab-Windows-v1.2.0.zip`
-- **Android** phone or **Google TV / Android TV** (7.0 or newer, 32- or 64-bit): `RushCab-Android-v1.2.0.apk`
+- **Windows** (10 or 11, 64-bit): `RushCab-Windows-v1.2.1.zip`
+- **Android** phone or **Google TV / Android TV** (7.0 or newer, 32- or 64-bit): `RushCab-Android-v1.2.1.apk`
 
 ## Install
 
@@ -31,6 +31,8 @@ signed with a paid certificate, so Windows SmartScreen may say "Windows protecte
 **Android:** download the APK on your phone, open it, allow "Install unknown apps" for the app you opened it with,
 then tap Install. If Play Protect warns about it, tap **More details → Install anyway**. If you had an earlier test
 version installed, uninstall it first.
+
+**Google TV / Android TV:** in the Downloader app, enter `andrewsmith4501-oss.github.io/rush-cab1/apk` to get the latest APK.
 
 ## Credits
 
