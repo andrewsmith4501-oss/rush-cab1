@@ -1,4 +1,4 @@
-﻿<img src="icon.png" width="96" align="right" alt="Rush Cab icon">
+<img src="icon.png" width="96" align="right" alt="Rush Cab icon">
 
 # Rush Cab
 
@@ -19,8 +19,8 @@ Two art styles: **Realistic**, and **Brick**, a toy-brick and voxel look (F3, or
 
 Get the latest version from **[Releases](../../releases/latest)**:
 
-- **Windows** (10 or 11, 64-bit): `RushCab-Windows-v1.0.0.zip`
-- **Android** (7.0 or newer, 64-bit): `RushCab-Android-v1.0.0.apk`
+- **Windows** (10 or 11, 64-bit): `RushCab-Windows-v1.2.0.zip`
+- **Android** phone or **Google TV / Android TV** (7.0 or newer, 32- or 64-bit): `RushCab-Android-v1.2.0.apk`
 
 ## Install
 
